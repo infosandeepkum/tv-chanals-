@@ -1,0 +1,230 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="SanskarHD" tvg-name="Sanskar HD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SANSKAR/images/LOGO_HD/image.png" group-title="Culture;Religious",Sanskar HD
+https://d34z4embz0hjf6.cloudfront.net/out/v1/7ac2789ff9a544a49337d1ffc54ce61c/index.m3u8
+
+#EXTM3U
+#EXTINF:-1 tvg-id="BBCForest" tvg-name="BBC Forest" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bb/BBC_logo.png" group-title="Nature",BBC Forest
+https://streamer.nexyl.uk/48559ccd-6400-457d-8acc-06b9e24c2ed8.m3u8
+
+#EXTM3U
+#EXTINF:-1 tvg-id="RakutenTV" tvg-name="Rakuten TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6f/Rakuten_TV_logo.png" group-title="Entertainment",Rakuten TV
+https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="AdventureEarth" tvg-name="Adventure Earth" tvg-logo="https://i.imgur.com/3kXQwqM.png" group-title="Science/Nature",Adventure Earth
+https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="AuthenticHistory" tvg-name="Authentic History" tvg-logo="https://i.imgur.com/7kYwqQm.png" group-title="History",Authentic History
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="NatureTime" tvg-name="Nature Time" tvg-logo="https://i.imgur.com/auHH1Ig.png" group-title="Science/Nature",Nature Time
+https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TinyPop" tvg-name="Tiny Pop" tvg-logo="https://i.imgur.com/4jYwqQm.png" group-title="Kids",Tiny Pop
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="PopKids" tvg-name="Pop Kids" tvg-logo="https://i.imgur.com/5kYwqQm.png" group-title="Kids",Pop Kids
+https://amg01753-narrativeentert-popkids-lggb-xyy5k.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-popkids-lggb/playlist.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ZeeOne" tvg-name="Zee One" tvg-logo="https://i.imgur.com/8kYwqQm.png" group-title="Entertainment",Zee One
+https://amg17931-zee-amg17931c6-samsung-au-8872.playouts.now.amagi.tv/playlist/amg17931-asiatvusaltdfast-zeeworld-samsungau/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="DiscoverFilm" tvg-name="Discover Film" tvg-logo="https://i.imgur.com/9kYwqQm.png" group-title="Movies",Discover Film
+https://discoverfilm-discoverfilm-1-gb.samsung.wurl.tv/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="MovieSphereUK" tvg-name="MovieSphere UK" tvg-logo="https://i.imgur.com/6kYwqQm.png" group-title="Movies",MovieSphere UK
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="MoviesRakuten" tvg-name="Movies Rakuten" tvg-logo="https://i.imgur.com/7rYwqQm.png" group-title="Movies",Movies Rakuten
+https://0145451975a64b35866170fd2e8fa486.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5987/master.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ActionRakuten" tvg-name="Action Rakuten" tvg-logo="https://i.imgur.com/7tYwqQm.png" group-title="Movies",Action Rakuten
+https://54045f0c40fd442c8b06df076aaf1e85.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6065/master.m3u8
+#EXTINF:-1 tvg-id="KidsRakuten" tvg-name="Kids Rakuten" tvg-logo="https://i.imgur.com/7yYwqQm.png" group-title="Kids",Kids Rakuten
+https://e3207568b726401995c25670faaf32e4.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6203/master.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="SportFIFA" tvg-name="Sport FIFA" tvg-logo="https://i.imgur.com/8yYwqQm.png" group-title="Sports",Sport FIFA
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="Nepal1" tvg-name="Nepal-1" tvg-logo="https://i.imgur.com/ayYwqQm.png" group-title="News",Nepal-1
+https://d1msejlow1t3l4.cloudfront.net/fta/nepal1/chunks.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="KidsTamil" tvg-name="Kids Tamil" tvg-logo="https://i.imgur.com/9yYwqQm.png" group-title="Kids",Kids Tamil
+http://103.229.254.25:7001/play/a0dl/index.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="RTMASEANMusic" tvg-name="RTM ASEAN Music" tvg-logo="https://i.imgur.com/hyYwqQm.png" group-title="Music",RTM ASEAN Music
+https://d25tgymtnqzu8s.cloudfront.net/event/smil:event1/chunklist_b2596000_slENG.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ONDramasVietnamHD" tvg-name="ON Dramas Vietnam HD" tvg-logo="https://i.imgur.com/gyYwqQm.png" group-title="Entertainment",ON Dramas Vietnam HD
+https://freem3u.xyz/api/live/play.m3u8?vid=177
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ONKidsVietnamHD" tvg-name="ON Kids Vietnam HD" tvg-logo="https://i.imgur.com/fyYwqQm.png" group-title="Kids",ON Kids Vietnam HD
+https://HaNoiIPTV.short.gy/HaNoiIPTV-ON_Kids_HD_du_phong
+#EXTM3U
+
+#EXTINF:-1 tvg-id="ONCineVietnamHD" tvg-name="ON Cine Vietnam HD" tvg-logo="https://i.imgur.com/eyYwqQm.png" group-title="Movies",ON Cine Vietnam HD
+https://HaNoiIPTV.short.gy/HaNoiIPTV-ON_Cine_HD_du_phong
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nnqpYNm.png" group-title="Sports",DD Sports 2.0
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s149166_ld_h15_aa.png?lock=720x540" group-title="Sports",Sony Sports Ten 4 Telugu (1080p)
+https://sl.vodep39240327.workers.dev/channel/SONY%20TEN%204%20HD.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/kHerF19.png" group-title="Sports",Star Sports 2 Hindi HD (1080p)
+http://103.157.248.140:8000/play/a01m/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://dtil.tmsimg.com/assets/s143133_ld_h15_aa.png?lock=720x540" group-title="Documentary",History TV18 HD (1080p)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/HistoryTV18HD.m3u8
+
+#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdYDuOawIs57oT6PcXREjNLnVUF58DK9qrsQ&s" group-title="Kids",Jungle Book
+https://cc-4bhi5osabejc9.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-4bhi5osabejc9/junglebook.m3u8
+
+#EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Cricket 🏏",Star Sports SL 1 🇮🇳
+https://mflixott.com/tv/plusbox/live/StarSportsSelect1/index.m3u8
+
+#EXTINF:-1 tvg-logo="https://i.imgur.com/1ENdbZn.png" group-title="Movies",Mix Hollywood (1080p)
+https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="SonyCricket" tvg-name="Sony Sports 5 HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Cricket 🏏",Sony Cricket
+https://ottbanglaplatform.com/tv/toffee/live.php?id=sony_sports_5_hd&e=.m3u8
+
+#EXTINF:-1 tvg-id="SonyFIFA" tvg-name="Sony Sports 2 HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Football ⚽",Sony FIFA
+https://ottbanglaplatform.com/tv/toffee/live.php?id=sony_sports_2_hd&e=.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TenCricket" tvg-name="Ten Cricket HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Cricket 🏏",Ten Cricket
+https://ottbanglaplatform.com/tv/toffee/live.php?id=ten_cricket&e=.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="EuroSportsWWE" tvg-name="Euro Sports HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="WWE 🤼",WWE
+https://ottbanglaplatform.com/tv/toffee/live.php?id=euro_sports_hd&e=.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="StarNews" tvg-name="Star News HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",Star News
+https://owrcovcrpy.gpcdn.net/bpk-tv/1710/output/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="KidsChannel" tvg-name="Kids TV HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",Kids TV
+https://live20.bozztv.com/giatvplayout7/giatv-209622/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="KidsChannel2" tvg-name="Kids TV HD 2" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",Kids TV 2
+https://live20.bozztv.com/giatvplayout7/giatv-209624/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="KidsChannel3" tvg-name="Kids TV HD 3" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",Kids TV 3
+https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="RongeenTV" tvg-name="Rongeen TV" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",Rongeen TV
+https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-id="SRKTVKids" tvg-name="SRK TV Kids" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",SRK TV Kids
+https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="RongeenKidsExtra" tvg-name="Rongeen Kids Extra" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",Rongeen Kids Extra
+https://server.zillarbarta.com/zbcatun/video.m3u8
+
+#EXTINF:-1 tvg-id="ZooMooKids" tvg-name="ZooMoo Kids" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Kids 👶",ZooMoo Kids
+https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="Sochi24Discovery" tvg-name="Sochi 24 Discovery" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Discovery 🌍",Sochi 24 Discovery
+http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="WildEarth" tvg-name="Wild Earth" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Discovery 🌍",Wild Earth
+https://wildearth-plex.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-id="BBCEarth" tvg-name="BBC Earth" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Discovery 🌍",BBC Earth
+https://amg00793-bbcstudios-amg00793c3-lg-us-2528.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearta-lgus/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="AccuWeather" tvg-name="AccuWeather" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Weather ☀️🌧️",AccuWeather
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00684-accuweather-accuweather-plex/playlist.m3u8?v=1
+
+#EXTINF:-1 tvg-id="AmazonSat" tvg-name="Amazon Sat" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Weather ☀️🌧️",Amazon Sat
+https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
+
+#EXTINF:-1 tvg-id="OutdoorChannel" tvg-name="Outdoor Channel NZ" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Weather ☀️🌧️",Outdoor Channel NZ
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="RealWild" tvg-name="Real Wild" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Discovery 🌍",Real Wild
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MTKLive" tvg-name="MTK Live" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",MTK Live
+https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TimesOfIndia" tvg-name="Times Of India" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",Times Of India
+https://live.sli.ke/live/npnhm84gz9/master.m3u8
+
+#EXTINF:-1 tvg-id="DigitalFashion" tvg-name="Digital Fashion" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Fashion 👗",Digital Fashion
+http://115.187.41.216:8080/hls/digitalfashion/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="France24EN" tvg-name="France 24 English" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",France 24 English
+https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_2300.m3u8
+
+#EXTINF:-1 tvg-id="DWNews" tvg-name="DW News" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",DW News
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream02/streamPlaylist.m3u8
+
+#EXTINF:-1 tvg-id="CNNNow" tvg-name="CNN Now" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",CNN Now
+https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TRTWorld" tvg-name="TRT World" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-id="RTNews" tvg-name="RT News" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",RT News
+https://rt-glb.rttv.com/live/rtnews/playlist.m3u8
+
+#EXTINF:-1 tvg-id="DWNewsAlt" tvg-name="DW News (Alt)" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",DW News (Alt)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTM3U
+
+#EXTINF:-1 tvg-id="LeadStory" tvg-name="Lead Story" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",Lead Story
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg02703-leadstory-leadstory-samsungau/playlist.m3u8
+
+#EXTINF:-1 tvg-id="IndiaToday" tvg-name="India Today" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",India Today
+https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NDTV24x7" tvg-name="NDTV 24x7" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="News 📰",NDTV 24x7
+https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
+
+#EXTM3U
+
+#EXTINF:-1 tvg-id="NMXRadio" tvg-name="NMX Live Radio" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="FM Radio 📻",NMX Live Radio
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+
+#EXTINF:-1 tvg-id="ZenoFM1" tvg-name="Zeno FM 1" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="FM Radio 📻",Zeno FM 1
+https://stream-140.zeno.fm/g372rxef798uv?zs=zMsr18fRTH-5eFy8qKIW-g
+
+#EXTINF:-1 tvg-id="ZenoFM2" tvg-name="Zeno FM 2" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="FM Radio 📻",Zeno FM 2
+https://stream-160.zeno.fm/zu59ykebs2zuv?zs=TJdihQC0Q8CabTsCGBWA4A
+
